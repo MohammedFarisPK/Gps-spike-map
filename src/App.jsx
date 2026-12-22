@@ -520,10 +520,10 @@ const getTotalDistanceTravelled = async (type, routeDetails, routeId = null) => 
         let processedRouteDetails_3 = [];
         let processedRouteDetails_4 = [];
 
-        // Apply GPS spike removal and Kalman filter
-        const despikedRouteDetails = filterGpsPoints(routeDetails);
+        // Apply Kalman filter (spike removal disabled to match backend)
+        // const despikedRouteDetails = filterGpsPoints(routeDetails);
         const kalmanFilter = new KalmanLatLong(3.0);
-        processedRouteDetails_1 = kalmanFilter.processSelectedPoints(despikedRouteDetails);
+        processedRouteDetails_1 = kalmanFilter.processSelectedPoints(routeDetails);
 
         // Threshold-based thinning
         let lastValidRouteDetail = processedRouteDetails_1[0];
