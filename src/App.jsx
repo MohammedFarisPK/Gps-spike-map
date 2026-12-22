@@ -722,8 +722,9 @@ const MapTracker = () => {
   const [totalDistance, setTotalDistance] = useState(0);
   const [center, setCenter] = useState([13.0827, 80.2707]);
 
-  const [userId, setUserId] = useState('39de6baa-6e77-4a93-a5b4-dbd829d91ed5');
-  const [date, setDate] = useState('2026-06-02');
+  const [userId, setUserId] = useState('96ebf3ec-fa9f-4c43-bd73-0cff89fc4fd6');
+  const [date, setDate] = useState('2026-12-21');
+
 
   const fetchMapData = useCallback(async () => {
     try {
